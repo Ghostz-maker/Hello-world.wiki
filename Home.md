@@ -1,4 +1,4 @@
-# Welcome to the disease-world wiki!
+# Welcome to the Disease-World wiki!
 
 ![https://www.nhp.gov.in/disease-a-z](https://www.nhp.gov.in/images/a_to_z.png)
 
