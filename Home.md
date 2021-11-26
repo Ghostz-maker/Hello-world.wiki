@@ -17,4 +17,3 @@
 * Cancer,
 > ...
  
-**For more information visit https://www.nhp.gov.in/disease-a-z**
