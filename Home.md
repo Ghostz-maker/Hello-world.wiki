@@ -5,16 +5,17 @@
 ## There are two types of diseases.
 ### Chronic and Non Chronic
 
-### 1. Worst Chronic Diseases are:
+### Worst Chronic Diseases are:
 * Autoimmune,
 * Lupus,
 * Multiple Sceloris,
 > ...
 
-### 2. Worst Non Chronic Diseases are:
+### Worst Non Chronic Diseases are:
 * Heart Disease,
 * Diabetes,
 * Cancer,
 > ...
  
 **For more information visit https://www.nhp.gov.in/disease-a-z**
+_end_
