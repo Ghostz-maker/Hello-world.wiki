@@ -2,7 +2,7 @@
 
 ![https://www.nhp.gov.in/disease-a-z](https://www.nhp.gov.in/images/a_to_z.png)
 
-                                              ## There are two types of diseases.
+## There are two types of diseases.
 ### Chronic and Non Chronic
 
 ### Worst Chronic Diseases are:
@@ -17,4 +17,4 @@
 * Cancer,
 > ...
  
-
+**For more information visit https://www.nhp.gov.in/disease-a-z**
